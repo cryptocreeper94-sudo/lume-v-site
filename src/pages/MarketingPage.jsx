@@ -40,7 +40,25 @@ export default function MarketingPage() {
   return (
     <div className="marketing-page">
       <nav className="nav-header">
-        <div className="nav-logo">
+        <div className="nav-logo" style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+          <a
+            href="https://invariant.tlid.io"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '6px 12px',
+              border: '1px solid rgba(255,255,255,0.16)',
+              borderRadius: '6px',
+              color: 'rgba(255,255,255,0.75)',
+              textDecoration: 'none',
+              fontSize: '0.75rem',
+              fontWeight: 600,
+              letterSpacing: '0.04em'
+            }}
+          >
+            ← Invariant
+          </a>
           <Shield size={28} color="#ffffff" />
           <span>Lume-V</span>
         </div>
@@ -403,8 +421,8 @@ export default function MarketingPage() {
             <Carousel cardWidth={380}>
               <div className="feature-card">
                 <div className="feature-card-body">
-                  <h3 className="feature-card-title">In Use on Our Own Product</h3>
-                  <p className="feature-card-desc">Lume-V v2.0 governs every language-model response in AXIOM42, DarkWave's own assistant. Unsourced specifics are labelled or blocked, and safety failures are always blocked.</p>
+                  <h3 className="feature-card-title">In Use on Our Own Products</h3>
+                  <p className="feature-card-desc">Lume-V v2.0 governs language-model and agent responses across AXIOM42 (axiom42.com) and Axiom Studio (axiomstudio.dev). Unsourced specifics are labelled or blocked, and safety failures are always blocked.</p>
                 </div>
               </div>
               <div className="feature-card">
