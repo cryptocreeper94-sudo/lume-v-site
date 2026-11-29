@@ -12,7 +12,7 @@ import Footer from '../components/Footer';
 // and the founder's master handoff. Do not add metrics, deployments or prices here
 // without a source; see Part XXVI of the handoff.
 // Images live in public/images. Prefix with the build base so they resolve both at
-// lumev.tlid.io (base /) and inside the ecosystem site at invariant.tlid.io/lume-v/.
+// lumev.tlid.io (base /) and inside the ecosystem site at invariantnexus.com/lume-v/.
 const img = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 const PILOT_MAILTO = 'mailto:team@dwsc.io?subject=Lume-V%20Shadow-Mode%20Pilot';
 
@@ -42,7 +42,7 @@ export default function MarketingPage() {
       <nav className="nav-header">
         <div className="nav-logo" style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <a
-            href="https://invariant.tlid.io"
+            href="https://invariantnexus.com"
             style={{
               display: 'inline-flex',
               alignItems: 'center',
