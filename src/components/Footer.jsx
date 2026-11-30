@@ -1,7 +1,7 @@
 import React from 'react';
 
 const ECO_LINKS = [
-  { label: 'Invariant Ecosystem', href: 'https://invariantnexus.com' },
+  { label: 'Invariant Nexus', href: 'https://invariantnexus.com' },
   { label: 'AXIOM42', href: 'https://axiom42.com' },
   { label: 'Axiom Studio', href: 'https://axiomstudio.dev' },
   { label: 'Lume Language', href: 'https://lume-lang.com' },
