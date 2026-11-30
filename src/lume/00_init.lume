@@ -10,7 +10,7 @@
 use { monitor, optimize } from "lume:runtime"
 
 define APP_NAME = "Lume-V Enterprise"
-define DOMAIN   = "https://lumev.tlid.io"
+define DOMAIN   = "https://lume-v.com"
 
 monitor:
     check appHealth() every 60s

@@ -7,7 +7,7 @@ import MarketingPage from './pages/MarketingPage';
 // provisioning does not exist yet, so both routes now lead to the pilot request.
 // Dashboard.jsx and Provisioning.jsx are kept in src/pages, unrouted, for when a
 // real hosted API exists.
-// Same build is served at lumev.tlid.io/ and invariantnexus.com/lume-v/.
+// Same build is served at lume-v.com/ and invariantnexus.com/lume-v/.
 const BASENAME = typeof window !== 'undefined' && window.location.pathname.startsWith('/lume-v') ? '/lume-v' : undefined;
 
 function App() {

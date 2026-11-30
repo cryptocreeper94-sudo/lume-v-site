@@ -12,7 +12,7 @@ import Footer from '../components/Footer';
 // and the founder's master handoff. Do not add metrics, deployments or prices here
 // without a source; see Part XXVI of the handoff.
 // Images live in public/images. Prefix with the build base so they resolve both at
-// lumev.tlid.io (base /) and inside the ecosystem site at invariantnexus.com/lume-v/.
+// lume-v.com (base /) and inside the ecosystem site at invariantnexus.com/lume-v/.
 const img = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 const PILOT_MAILTO = 'mailto:team@dwsc.io?subject=Lume-V%20Shadow-Mode%20Pilot';
 

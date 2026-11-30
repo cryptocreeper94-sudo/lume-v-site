@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
   // Relative base: the invariant container serves this one build at both
-  // lumev.tlid.io/ and invariantnexus.com/lume-v/ (see D:\invariant-ecosystem\build.sh).
+  // lume-v.com/ and invariantnexus.com/lume-v/ (see D:\invariant-ecosystem\build.sh).
   base: './',
   plugins: [
     react(),

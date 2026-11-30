@@ -6,7 +6,7 @@
 
 Enterprise documentation, telemetry showcase, and pilot portal for **Lume-V**, checking AI-generated proposals against seven deterministic safety invariants with inspectable reasoning traces and Ed25519-signed decision certificates.
 
-- **Live Platform:** [lumev.tlid.io](https://lumev.tlid.io)
+- **Live Platform:** [lume-v.com](https://lume-v.com)
 - **Trust Layer Portal:** [trustlayer.tlid.io](https://trustlayer.tlid.io)
 - **3-Scale Fractal Proof Verifier:** [trustlayer.tlid.io/verify.html](https://trustlayer.tlid.io/verify.html)
 
