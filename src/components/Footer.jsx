@@ -5,7 +5,7 @@ const ECO_LINKS = [
   { label: 'AXIOM42', href: 'https://axiom42.com' },
   { label: 'Axiom Studio', href: 'https://axiomstudio.dev' },
   { label: 'Lume Language', href: 'https://lume-lang.com' },
-  { label: 'Fractal Ledger (FLA)', href: 'https://fla.tlid.io' },
+  { label: 'Fractal Ledger (FLA)', href: 'https://fractalledger.io' },
   { label: 'Trust Layer', href: 'https://trustlayer.tlid.io' },
   { label: 'LumeScan', href: 'https://lumescan.tech' },
   { label: 'DarkWave Studios', href: 'https://darkwavestudios.io' },
