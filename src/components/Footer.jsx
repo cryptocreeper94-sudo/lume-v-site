@@ -3,10 +3,14 @@ import React from 'react';
 const ECO_LINKS = [
   { label: 'Invariant Nexus', href: 'https://invariantnexus.com' },
   { label: 'AXIOM42', href: 'https://axiom42.com' },
+  { label: 'Axiom42 News', href: 'https://axiom42news.com' },
   { label: 'Axiom Studio', href: 'https://axiomstudio.dev' },
   { label: 'Lume Language', href: 'https://lume-lang.com' },
+  { label: 'LumeProof', href: 'https://lumeproof.com' },
+  { label: 'Truth Observatory', href: 'https://truthobservatory.com' },
   { label: 'Fractal Ledger (FLA)', href: 'https://fractalledger.io' },
   { label: 'Trust Layer', href: 'https://trustlayer.tlid.io' },
+  { label: 'TLID', href: 'https://tlid.io' },
   { label: 'LumeScan', href: 'https://lumescan.tech' },
   { label: 'DarkWave Studios', href: 'https://darkwavestudios.io' },
 ];
